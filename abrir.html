@@ -24,7 +24,12 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
   var RUTAS = {
     'auth/callback': ['¡Correo confirmado!', 'Tu cuenta ya está activa. Tocá el botón para entrar a la app.'],
     'auth/restablecer': ['Elegí tu contraseña nueva', 'Tocá el botón para seguir en la app.'],
-    'auth/pin': ['Elegí tu PIN nuevo', 'Tocá el botón para seguir en la app, en el mismo celular donde lo pediste.']
+    'auth/pin': ['Elegí tu PIN nuevo', 'Tocá el botón para seguir en la app, en el mismo celular donde lo pediste.'],
+    'invitacion-admin': ['Te invitaron a ser admin', 'Tocá el botón para abrir la invitación en la app. Entrá con el mismo correo al que te llegó.']
+  };
+  // Texto de ayuda propio de cada ruta (las demás usan el de la página).
+  var AYUDA = {
+    'invitacion-admin': 'Si el botón no abre nada, abrí Portal CEQ a mano: la invitación aparece en Inicio cuando entrás con ese correo. Si todavía no tenés cuenta, creala con ese mismo correo.'
   };
   var q = new URLSearchParams(location.search);
   var h = new URLSearchParams(location.hash.replace(/^#/, ''));
@@ -46,6 +51,7 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
   }
   document.getElementById('titulo').textContent = titulo;
   document.getElementById('texto').textContent = texto;
+  if (AYUDA.hasOwnProperty(ruta)) document.getElementById('ayuda').textContent = AYUDA[ruta];
   document.title = titulo + ' · Portal CEQ';
   var resto = ruta + (sal.toString() ? '?' + sal.toString() : '');
   var esquema = 'ceqapp://' + resto;
