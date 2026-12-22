@@ -1,4 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Volver a Portal CEQ</title><link rel="icon" href="favicon.png"><style>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Volver a Portal FCQ</title><link rel="icon" href="favicon.png"><style>
 :root{--marino:#173874;--celeste:#2A8FCC;--cielo:#EFF7FE;--texto:#1d2433;--suave:#5b6577;--fondo:#ffffff}
 @media (prefers-color-scheme:dark){:root{--marino:#9cc0ff;--cielo:#172238;--texto:#e7ecf5;--suave:#a8b3c7;--fondo:#0e1524}}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.55;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
@@ -13,8 +13,8 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
 <img src="logo-ceq.png" alt="">
 <h1 id="titulo">Listo</h1>
 <p id="texto">Tocá el botón para volver a la app.</p>
-<a id="boton" class="boton" href="#">Abrir Portal CEQ</a>
-<div class="tarjeta" id="ayuda">Si el botón no abre nada, abrí Portal CEQ a mano. Si estabas confirmando tu correo, entrá con <strong>Iniciar sesión</strong> y tu correo y contraseña.</div>
+<a id="boton" class="boton" href="#">Abrir Portal FCQ</a>
+<div class="tarjeta" id="ayuda">Si el botón no abre nada, abrí Portal FCQ a mano. Si estabas confirmando tu correo, entrá con <strong>Iniciar sesión</strong> y tu correo y contraseña.</div>
 </main>
 <script>
 (function () {
@@ -29,7 +29,7 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
   };
   // Texto de ayuda propio de cada ruta (las demás usan el de la página).
   var AYUDA = {
-    'invitacion-admin': 'Si el botón no abre nada, abrí Portal CEQ a mano: la invitación aparece en Inicio cuando entrás con ese correo. Si todavía no tenés cuenta, creala con ese mismo correo.'
+    'invitacion-admin': 'Si el botón no abre nada, abrí Portal FCQ a mano: la invitación aparece en Inicio cuando entrás con ese correo. Si todavía no tenés cuenta, creala con ese mismo correo.'
   };
   var q = new URLSearchParams(location.search);
   var h = new URLSearchParams(location.hash.replace(/^#/, ''));
@@ -52,7 +52,7 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
   document.getElementById('titulo').textContent = titulo;
   document.getElementById('texto').textContent = texto;
   if (AYUDA.hasOwnProperty(ruta)) document.getElementById('ayuda').textContent = AYUDA[ruta];
-  document.title = titulo + ' · Portal CEQ';
+  document.title = titulo + ' · Portal FCQ';
   var resto = ruta + (sal.toString() ? '?' + sal.toString() : '');
   var esquema = 'ceqapp://' + resto;
   var android = /android/i.test(navigator.userAgent);
