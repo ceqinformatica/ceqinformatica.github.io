@@ -52,7 +52,7 @@ h1{color:var(--marino);font-size:1.45rem;margin:18px 0 8px}p{margin:0 0 14px;col
   document.getElementById('titulo').textContent = titulo;
   document.getElementById('texto').textContent = texto;
   if (AYUDA.hasOwnProperty(ruta)) document.getElementById('ayuda').textContent = AYUDA[ruta];
-  document.title = titulo + ' · Portal FCQ';
+  document.title = titulo + ' - Portal FCQ';
   var resto = ruta + (sal.toString() ? '?' + sal.toString() : '');
   var esquema = 'ceqapp://' + resto;
   var android = /android/i.test(navigator.userAgent);
