@@ -38,7 +38,7 @@ h2{font-weight:700;font-size:18px;line-height:23px;color:var(--tinta);scroll-mar
 .lista li+li{margin-top:4px}
 .lista li>span:first-child{flex:none;min-width:18px}
 .lista li>span:last-child{flex:1;min-width:0}
-.nota{background:var(--nota);border-left:4px solid var(--azul);border-radius:8px;padding:12px 14px}
+.nota{background:var(--nota);border-radius:8px;padding:12px 14px}
 .hoja>.nota{margin-top:12px;margin-bottom:12px}
 .nota>*+*{margin-top:12px}
 .domicilio{font-size:14px;line-height:20px;color:var(--suave)}
