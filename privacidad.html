@@ -1,45 +1,127 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacidad · Portal FCQ</title><link rel="icon" href="favicon.png"><style>
-:root{--marino:#173874;--cielo:#EFF7FE;--texto:#1d2433;--suave:#5b6577;--fondo:#ffffff}
-@media (prefers-color-scheme:dark){:root{--marino:#9cc0ff;--cielo:#172238;--texto:#e7ecf5;--suave:#a8b3c7;--fondo:#0e1524}}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.6}
-header{background:#173874;color:#fff;padding:20px 16px}header .c{display:flex;align-items:center;gap:12px}
-header img{width:44px;height:44px;background:#fff;border-radius:50%;padding:4px}header a{color:#fff;text-decoration:none;font-weight:700;letter-spacing:.04em}
-.c{max-width:760px;margin:0 auto}main{padding:24px 16px 48px}h1{color:var(--marino);text-transform:uppercase;letter-spacing:.03em;font-size:1.6rem;margin:.2em 0 .4em}
-h2{color:var(--marino);font-size:1.15rem;margin-top:1.8em}.tarjeta{background:var(--cielo);border-radius:14px;padding:16px 18px;margin:12px 0}
-a{color:var(--marino)}footer{border-top:1px solid #d9e2ef;padding:20px 16px;color:var(--suave);font-size:.9rem}
-ul{padding-left:1.2em}
-</style></head><body>
-<header><div class="c"><img src="logo-ceq.png" alt=""><a href="./">Portal FCQ · App del Centro de Estudiantes de Química</a></div></header>
-<main class="c">
-<h1>Política de privacidad de Portal FCQ</h1>
-<p><em>Última actualización: 25 de diciembre de 2026</em></p>
-<p>Portal FCQ, la app del <strong>Centro de Estudiantes de Química (CEQ) de la Facultad de Ciencias Químicas de la Universidad Nacional de Asunción</strong> ayuda a los estudiantes a organizar su vida académica: malla de la carrera, cálculo de firma, notas, horario, calendario, carnet de socio y comunicados del CEQ.</p>
-<h2>Qué datos usamos</h2>
-<ul>
-<li><strong>Al iniciar sesión con correo, con Google o con Microsoft (si está habilitado):</strong> tu nombre, tu correo electrónico y tu foto de perfil. No accedemos a tu Gmail, tu Drive, tu Outlook ni a ningún otro dato de esas cuentas.</li>
-<li><strong>Lo que cargás vos en la app:</strong> cédula, carrera y plan, año de ingreso, materias aprobadas y sus notas, evaluaciones, asistencia, horario, eventos y recordatorios.</li>
-<li><strong>Si sos socio del CEQ:</strong> los datos de tu carnet (nombre, cédula, número de socio, vigencia y foto), la fecha de pago y la observación que, en su caso, anote el CEQ, y el registro de cada verificación de tu carnet.</li>
-<li><strong>Si pedís tu carnet desde la app:</strong> tu nombre, tu cédula, tu número de socio (si lo ponés), la vigencia y la foto del carnet físico que envíes para que el CEQ la revise. La foto se conserva hasta que elimines tu cuenta; si lo pedís por correo, la borramos dentro de los 30 días.</li>
-<li><strong>Si importás tu extracto de notas:</strong> el archivo se lee una sola vez para cargar tus materias y no se guarda.</li>
-<li><strong>Si le preguntás a Curie, el asistente de la app:</strong> tu pregunta (y la anterior, si repreguntás), el nombre de tu carrera y de tu plan, y los últimos mensajes de la conversación con Curie (hasta cuatro: tus preguntas y las respuestas de Curie que no usaron tus datos académicos) para entender a qué te referís. Cuando la pregunta es sobre tu situación académica, también un resumen de tu carrera, tu plan y tus materias con su estado y sus notas. No agregamos tu nombre, tu cédula ni tu correo.</li>
-<li><strong>Si activás las notificaciones:</strong> un identificador de tu celular para enviarte avisos y recordatorios. Se borra al cerrar sesión o al eliminar la cuenta, salvo una copia en el registro de envíos recientes, que se borra automáticamente a los 2 días.</li>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidad - Portal FCQ</title>
+<meta name="description" content="Qué datos usa Portal FCQ, la app del Centro de Estudiantes de Química, quién los ve y cómo se borran.">
+<meta name="theme-color" content="#CDE7F8" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#112C40" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<header>
+<div class="barra ancho"><a class="volver" href="./" aria-label="Volver al inicio"><svg width="19" height="19" viewBox="0 0 512 512" fill="none" stroke="currentColor" stroke-width="48" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M328 112 184 256l144 144"/></svg></a><p>Política de privacidad</p><span class="hueco"></span></div>
+<div class="borde"></div>
+</header>
+<main class="ancho">
+<h1>Política de privacidad</h1>
+<nav aria-label="Índice">
+<p>Índice</p>
+<a href="#articulo-1">Artículo 1. Marco normativo</a>
+<a href="#articulo-2">Artículo 2. Responsable del tratamiento</a>
+<a href="#articulo-3">Artículo 3. Datos personales que se tratan</a>
+<a href="#articulo-4">Artículo 4. Finalidades</a>
+<a href="#articulo-5">Artículo 5. Destinatarios y acceso</a>
+<a href="#articulo-6">Artículo 6. Almacenamiento y proveedores de servicios</a>
+<a href="#articulo-7">Artículo 7. Eliminación de la cuenta y de los datos</a>
+<a href="#articulo-8">Artículo 8. Derechos del titular</a>
+<a href="#articulo-9">Artículo 9. Medidas de seguridad</a>
+<a href="#articulo-10">Artículo 10. Menores de edad</a>
+<a href="#articulo-11">Artículo 11. Modificaciones</a>
+<a href="#articulo-12">Artículo 12. Contacto</a>
+</nav>
+<div class="hoja">
+<p class="fecha">Última actualización: 1 de enero de 2027</p>
+<p>La presente Política de Privacidad (en adelante, la «Política») informa de qué manera el Centro de Estudiantes de Química de la Facultad de Ciencias Químicas de la Universidad Nacional de Asunción (en adelante, el «CEQ») trata los datos personales de quienes utilizan Portal FCQ (en adelante, la «App»), su aplicación para ayudar a los estudiantes a organizar su vida académica: malla de la carrera, cálculo de firma, notas, horario, calendario, carnet de socio y comunicados del CEQ. Los términos con mayúscula inicial tienen el significado que les asignan los Términos y Condiciones, que se leen en la App.</p>
+<h2 id="articulo-1">Artículo 1. Marco normativo</h2>
+<p>El tratamiento de datos personales se realiza conforme a la Constitución Nacional, en particular sus artículos 33 (derecho a la intimidad) y 135 (habeas data); a la Ley N° 1682/2001 «Que reglamenta la información de carácter privado» y sus modificaciones; y a la Ley N° 7593/2025 «De Protección de Datos Personales en la República del Paraguay», a cuyos principios el CEQ se adecua desde la vigencia de esta Política, así como a las demás normas aplicables y a las que las modifiquen o reglamenten.</p>
+<h2 id="articulo-2">Artículo 2. Responsable del tratamiento</h2>
+<p>El responsable del tratamiento es el Centro de Estudiantes de Química, con domicilio en la Facultad de Ciencias Químicas, Universidad Nacional de Asunción, Campus Universitario, San Lorenzo, Paraguay. El tratamiento es gestionado por su Secretaría de Informática. Canal de contacto para cualquier asunto relativo a datos personales: <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a>.</p>
+<h2 id="articulo-3">Artículo 3. Datos personales que se tratan</h2>
+<p>Según el uso que haga de la App, se tratan los siguientes datos del Usuario:</p>
+<ol class="lista">
+<li><span>a)</span><span><strong>Datos de inicio de sesión:</strong> al iniciar sesión con correo electrónico, con Google o con Microsoft (si está habilitado), el nombre, el correo electrónico y la foto de perfil. La App no accede a Gmail, Drive, Outlook ni a ningún otro dato de esas cuentas.</span></li>
+<li><span>b)</span><span><strong>Datos que carga el Usuario:</strong> cédula, carrera y plan, año de ingreso (los de cada carrera, si lleva más de una), materias aprobadas y sus notas, evaluaciones, asistencia, horario, eventos y recordatorios, el día en que marca cada entrega como hecha, y los enlaces y notas que guarde en sus materias. El Usuario no debe guardar en ellos contraseñas ni datos personales de otras personas.</span></li>
+<li><span>c)</span><span><strong>Datos de socio:</strong> si el Usuario es socio del CEQ, los datos de su carnet (nombre, cédula, número de socio, vigencia y foto), la fecha de pago y la observación que, en su caso, anote el CEQ, así como el registro de cada verificación de su carnet.</span></li>
+<li><span>d)</span><span><strong>Solicitud de carnet:</strong> si el Usuario solicita su carnet desde la App, el nombre, la cédula, el número de socio (si lo indica), la vigencia y la foto del carnet físico que envía para su revisión por el CEQ. La foto se conserva hasta que el Usuario elimine su cuenta; si lo solicita por correo electrónico, el CEQ la borra dentro de los treinta (30) días.</span></li>
+<li><span>e)</span><span><strong>Extracto de notas:</strong> si el Usuario importa su extracto de notas, el archivo se lee una sola vez en su celular para cargar sus materias y no se guarda.</span></li>
+<li><span>f)</span><span><strong>Notificaciones:</strong> si el Usuario las activa, un identificador de su celular para enviarle avisos y recordatorios. Este identificador se borra al cerrar sesión o al eliminar la cuenta, salvo una copia en el registro de envíos recientes, que se borra automáticamente a los dos (2) días.</span></li>
+<li><span>g)</span><span><strong>Consultas al asistente de reglamentos:</strong> la pregunta que el Usuario escribe se envía, sin su nombre, a un servicio externo de inteligencia artificial para redactar la respuesta, junto con la pregunta anterior si repregunta, con el nombre de su carrera y de su plan y con los últimos mensajes de la conversación (hasta cuatro: las preguntas que ya respondió la inteligencia artificial y sus respuestas; lo que se respondió en el celular con sus datos académicos no se incluye) para entender a qué se refiere; no se envían sus materias, sus notas ni su avance: lo que pregunta sobre su propia carrera se responde en su celular, sin inteligencia artificial, y, si no se puede responder ahí, la pregunta se envía sin esos datos; en la pregunta se ajustan algunas palabras para buscar mejor (por ejemplo, los errores de tecleo), y lo demás se envía tal como el Usuario lo escribió, por lo que no debe incluir en ella sus notas ni otros datos personales; el CEQ no guarda la pregunta en sus servidores, salvo lo que el Usuario envíe al reportar una respuesta; las conversaciones con el asistente (preguntas, respuestas y las fuentes que se muestran; hasta las últimas treinta (30), con los últimos cuarenta (40) mensajes de cada una) quedan solo en el celular del Usuario (o en el navegador, si utiliza la App desde uno), salvo lo que envíe al reportar una respuesta, separadas por cuenta, y se borran desde el historial del chat (una por una o todas juntas), al cerrar sesión o al eliminar la cuenta; el CEQ solo registra la cuenta y la hora de cada consulta, para limitar cuántas se pueden hacer por día, y lo borra a los noventa (90) días.</span></li>
+<li><span>h)</span><span><strong>Tutorías:</strong> si el Usuario ofrece clases particulares, el nombre que escribe, las materias que enseña, la modalidad, su número de WhatsApp y una descripción. Cualquier persona con cuenta en la App, sea o no estudiante, puede ver esos datos y compartirlos, y el Usuario los publica solo después de aceptarlo expresamente. El número se entrega recién cuando alguien toca WhatsApp o compartir, con un tope por día. Puede editar, pausar o borrar su publicación en cualquier momento, salvo que el CEQ la haya sacado. De quien busca tutor solo se guarda cuántos números pidió en el día, no cuáles, y ese registro se borra la próxima vez que pide uno otro día o al eliminar la cuenta; el mensaje de WhatsApp se arma en su celular. Si el Usuario reporta una publicación, se guardan quién lo hizo, el motivo y el texto que escriba, que ve solo el CEQ, y cómo lo resolvió el CEQ; la persona reportada no ve quién la reportó, aunque administre la App, y su caso lo revisa otra persona del CEQ; si bloquea a alguien, se guarda quién bloqueó a quién, para no mostrarle sus publicaciones. Los bloqueos que hizo el Usuario se borran al eliminar su cuenta; sus reportes se conservan sin su nombre. Los reportes contra una publicación se conservan aunque se borre, hasta que la persona reportada elimine su cuenta; si vuelve a publicar, los que estén sin resolver pasan a la nueva publicación. Quienes administran la App ven quién hizo cada reporte y cuántos de los suyos se desestimaron mientras el Usuario conserve su cuenta. Si el CEQ saca una publicación, el Usuario no puede editarla ni borrarla: puede pedirle al CEQ su borrado, o eliminar su cuenta. En ese caso se conserva una huella de su correo (un código que se calcula a partir del correo y desde el cual no se lo puede leer), aunque elimine la cuenta, para que el CEQ revise su próxima publicación antes de que se vea; se borra cuando el CEQ le aprueba una.</span></li>
+<li><span>i)</span><span><strong>Suspensión de la cuenta:</strong> si el CEQ suspende la cuenta del Usuario, se guardan el motivo, la fecha, hasta cuándo dura, quién lo decidió, el reporte que la originó si se suspendió a quien lo hizo, la apelación que escriba el Usuario y la respuesta del CEQ. Lo ven el Usuario, salvo quién lo decidió y el reporte, y quienes administran la App. También se guarda la huella de su correo. Si el Usuario elimina su cuenta suspendida, se borra el texto de su apelación y se conservan el motivo, las fechas, la respuesta y la huella, sin su nombre ni su correo, para que la suspensión siga hasta la misma fecha si vuelve a registrarse con el mismo correo; se borran al llegar esa fecha, o antes si el CEQ levanta la suspensión. Si el Usuario conserva su cuenta, la huella se borra cuando la suspensión termina o se levanta, y el resto queda en el panel del CEQ hasta que elimine la cuenta.</span></li>
+<li><span>j)</span><span><strong>Sugerencias, reportes y encuestas:</strong> el texto de las sugerencias que envíe el Usuario y su voto en las encuestas; y, si el Usuario reporta una respuesta del asistente Curie, el motivo, su comentario, la pregunta y la respuesta, que la App le muestra antes de enviarlos. Si la respuesta usó sus datos académicos, el texto de esa respuesta no se envía. La pregunta y el comentario se envían tal como los escribió el Usuario, por lo que no debe incluir en ellos sus notas ni otros datos personales.</span></li>
+</ol>
+<h2 id="articulo-4">Artículo 4. Finalidades</h2>
+<p>4.1. Los datos se tratan exclusivamente para el funcionamiento de la App para el propio Usuario: mostrar su progreso, calcular su firma y sus promedios, y avisarle de fechas importantes.</p>
+<p>4.2. Los datos no se venden ni se utilizan con fines publicitarios. Los datos académicos del Usuario no se muestran a otros estudiantes. Lo que el propio Usuario decida publicar en Tutorías puede verlo cualquier persona con cuenta en la App. Solo acceden a ellos las personas y los proveedores de servicios que se indican en los artículos 5 y 6.</p>
+<h2 id="articulo-5">Artículo 5. Destinatarios y acceso</h2>
+<p>5.1. Los datos académicos del Usuario (notas, evaluaciones, asistencia, horario, agenda, y los enlaces y notas que guarde en sus materias) solo son visibles para el propio Usuario. La App no envía esos datos, ni las materias del Usuario, a los servicios de inteligencia artificial (ver el apartado de inteligencia artificial).</p>
+<p>5.2. Las personas que administran la App en el CEQ pueden ver, para dar soporte, el nombre, el correo electrónico, la foto de perfil, la cédula, la carrera, el plan, el año de ingreso, el rol en la App, la fecha de registro y el último ingreso del Usuario, y si su carnet está vigente. Pueden corregir su perfil y cambiarle el rol. No ven sus notas.</p>
+<p>5.3. Si el Usuario es socio, quienes administran la App también ven sus datos de socio, la foto de su carnet y el registro de sus verificaciones, y revisan las solicitudes de carnet con su foto.</p>
+<p>5.4. Si el Usuario es socio, quienes verifican su carnet también ven los datos necesarios para comprobarlo. Cada consulta queda registrada, y las búsquedas manuales tienen un límite por hora.</p>
+<p>5.5. Las sugerencias, incluidos los reportes de respuestas de Curie, las lee la Comisión Directiva del CEQ y, mientras el Usuario conserve su cuenta, quienes administran la App pueden ver quién envió cada una.</p>
+<p>5.6. Lo que el Usuario publica en Tutorías (nombre, materias, modalidad, descripción y número de WhatsApp) puede verlo cualquier persona con cuenta en la App.</p>
+<p>5.7. En las encuestas, nadie en la App puede ver qué votó cada Usuario: la App guarda por separado el registro de que votó y el voto.</p>
+<h2 id="articulo-6">Artículo 6. Almacenamiento y proveedores de servicios</h2>
+<p>6.1. Los datos se guardan en servidores de Supabase. Para su funcionamiento, la App utiliza los siguientes proveedores de servicios:</p>
+<ul class="lista">
+<li><span>-</span><span><strong>Supabase:</strong> almacenamiento de los datos de la App, con acceso protegido por usuario.</span></li>
+<li><span>-</span><span><strong>GitHub:</strong> preparación y almacenamiento de las copias de seguridad cifradas de la base de datos, en un repositorio privado.</span></li>
+<li><span>-</span><span><strong>Google o Microsoft:</strong> inicio de sesión, cuando el Usuario ingresa con esas cuentas.</span></li>
+<li><span>-</span><span><strong>Expo:</strong> envío de notificaciones, que entrega a través de Google (Android) o Apple (iPhone).</span></li>
+<li><span>-</span><span><strong>Servicios de inteligencia artificial (Cloudflare y, como respaldo, Groq):</strong> asistente Curie: se envía, sin su nombre, la pregunta del Usuario (y la anterior, si repregunta), el nombre de su carrera y de su plan y los últimos mensajes de la conversación con el asistente (hasta cuatro: las preguntas que ya respondió la inteligencia artificial y sus respuestas; lo que se respondió en el celular con sus datos académicos no se incluye). No se envían sus materias, sus notas ni su avance. Esos servicios pueden conservar lo que reciben según sus propios términos. El Usuario no debe escribir en sus preguntas sus notas ni otros datos personales. El CEQ solo guarda en sus servidores cuántas consultas hace cada cuenta por día (no la pregunta) y borra ese registro a los 90 días. El historial del chat se guarda únicamente en el celular del Usuario (o en el navegador, si utiliza la App desde uno), salvo lo que el Usuario decida enviar al CEQ al reportar una respuesta.</span></li>
+<li><span>-</span><span><strong>Cloudflare:</strong> publicación de la versión de la App para navegador. Recibe los datos técnicos de cada visita, como la dirección IP, y no los datos que carga el Usuario.</span></li>
+<li><span>-</span><span><strong>Brevo:</strong> envío de los correos de la App, como la confirmación de la cuenta, la recuperación de la contraseña o la recuperación del PIN.</span></li>
 </ul>
-<h2>Para qué los usamos</h2>
-<p>Solo para que la app funcione para vos: mostrar tu progreso, calcular tu firma y tus promedios, y avisarte de fechas importantes. No vendemos tus datos, no los usamos para publicidad y no mostramos tus datos académicos a otros estudiantes. Los proveedores de servicios que hacen funcionar la app están indicados en «Dónde se guardan» y «Asistente Curie». Si sos socio, quienes verifican tu carnet también ven los datos necesarios para comprobarlo.</p>
-<h2>Quién puede verlos</h2>
-<p>Tus notas, evaluaciones, asistencia, horario y agenda solo los ves vos, salvo el resumen de tus materias, con su estado y sus notas, que se envía a la inteligencia artificial cuando le preguntás a Curie por tu situación (ver abajo). El nombre de tu carrera y de tu plan se envía a la inteligencia artificial con cada consulta a Curie, y también lo ven quienes administran la app.</p>
-<p>Las personas que administran la app en el CEQ pueden ver, para dar soporte, tu nombre, tu correo electrónico, tu foto de perfil, tu cédula, tu carrera, tu plan, tu año de ingreso, tu rol en la app, tu fecha de registro y tu último ingreso, y si tu carnet está vigente. Pueden corregir tu perfil y cambiarte el rol. No ven tus notas. También revisan las solicitudes de carnet, con su foto, y, si sos socio, ven tus datos de socio, la foto de tu carnet y el registro de sus verificaciones.</p>
-<p>Las sugerencias que envíes las lee la comisión del CEQ y, mientras conserves tu cuenta, quienes administran la app pueden ver quién envió cada una. Las encuestas son anónimas.</p>
-<h2>Dónde se guardan</h2>
-<p>En servidores de Supabase, con acceso protegido por usuario. También usamos Google o Microsoft (inicio de sesión, si entrás con esas cuentas), Expo (notificaciones, que entrega a través de Google o Apple) y Brevo (correos de la app). Una vez por semana hacemos una copia de seguridad cifrada de la base, que se guarda en un repositorio privado de GitHub. Estos proveedores pueden tener sus servidores fuera de Paraguay. El desbloqueo con huella o rostro se hace en tu propio teléfono y no se envía a ningún servidor.</p>
-<h2>Asistente Curie e inteligencia artificial</h2>
-<p>Para redactar sus respuestas, Curie envía lo indicado arriba a un servicio externo de inteligencia artificial: <strong>Cloudflare</strong> y, como respaldo si ese servicio no está disponible, <strong>Groq</strong>. Esos servicios pueden conservar la información según sus propios términos y tener sus servidores fuera de Paraguay. No escribas datos personales en tus preguntas. El CEQ no guarda en sus servidores ni tu pregunta ni el resumen, salvo lo que envíes al reportar una respuesta: solo registra la cuenta y la hora de cada consulta, para limitar cuántas se hacen por día, y borra ese registro a los 90 días. El historial del chat (hasta los últimos 40 mensajes) queda solo en tu celular, salvo lo que envíes al reportar una respuesta, y se borra con la papelera del chat, al cerrar sesión o al eliminar la cuenta.</p>
-<p><strong>Si reportás una respuesta de Curie</strong>, le llegan al CEQ el motivo, tu comentario, tu pregunta y la respuesta, que la app te muestra antes de enviarlos. Si la respuesta usó tus datos académicos, su texto no se envía. La pregunta y el comentario se envían tal como los escribiste, así que no incluyas en ellos tus notas ni otros datos personales. Los reportes los lee la comisión del CEQ, igual que las sugerencias, y mientras conserves tu cuenta, quienes administran la app pueden ver quién envió cada uno. Si eliminás tu cuenta, quedan con su texto, ya sin vinculación con ella.</p>
-<h2>Borrar tus datos</h2>
-<p>Podés borrar tu cuenta y tus datos en cualquier momento desde la app, en <strong>Perfil › Eliminar mi cuenta</strong>. Se borran de la app al instante y no vas a poder recuperarlos. Pueden seguir en las copias de seguridad cifradas: conservamos las últimas 26 semanales, normalmente unos seis meses, y al hacer una nueva se borra la más antigua. Esas copias incluyen toda la base: tu correo, tu contraseña protegida con hash y también registros que en la app se borran antes, como el de consultas a Curie (90 días). No incluyen los archivos, como las fotos de carnet, y solo se usan para recuperar el servicio si algo falla; si restauramos una, volvemos a borrar las cuentas eliminadas después de ella que podamos identificar. Si ya no tenés la app, mirá <a href="eliminar-cuenta.html">cómo pedir que borremos tu cuenta</a>.</p>
-<p>Quedan las sugerencias y los reportes que enviaste, con su texto, ya sin vinculación con tu cuenta, y tus votos en encuestas, sin vinculación con ninguna persona. Si sos socio, el CEQ conserva tus datos en su padrón de socios (nombre, cédula, número de socio, vigencia, fecha de pago y observación) y el registro de las verificaciones de tu carnet, ya sin vincularlos a ninguna cuenta.</p>
-<h2>Contacto</h2>
-<p>Secretaría de Informática del CEQ — <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a></p>
+<p>6.2. Supabase y estos proveedores pueden almacenar los datos en servidores ubicados fuera de Paraguay.</p>
+<p>6.3. Si el Usuario utiliza la App desde un navegador, su sesión, una copia de los datos que ve y sus conversaciones con el asistente se guardan en ese navegador, y se borran de él al cerrar sesión. Solo permanecen el aspecto elegido y, si cerró sesión desde la pantalla de bloqueo, el PIN. En una computadora, si no pide mantener la sesión abierta, la App también los borra cuando se vuelve a abrir después de haber cerrado la pestaña; hasta entonces, el navegador puede conservarlos. Por eso, en una computadora compartida el Usuario debe cerrar sesión al terminar.</p>
+<p>6.4. El PIN y el desbloqueo con huella o rostro funcionan en el propio celular del Usuario y no se envían a ningún servidor.</p>
+<h2 id="articulo-7">Artículo 7. Eliminación de la cuenta y de los datos</h2>
+<p>7.1. El Usuario puede eliminar su cuenta en cualquier momento desde la App, con los siguientes pasos:</p>
+<ol class="lista">
+<li><span>1.</span><span>Ingresar a Perfil.</span></li>
+<li><span>2.</span><span>Desplazarse hasta el final.</span></li>
+<li><span>3.</span><span>Tocar «Eliminar mi cuenta».</span></li>
+</ol>
+<p>7.2. Al eliminar la cuenta se borran de la App, en forma definitiva para el Usuario, el perfil, las materias, notas, evaluaciones, finales, horario, agenda y recordatorios del Usuario, los enlaces y notas que guardó en sus materias, su publicación de tutorías, y los celulares registrados para notificaciones. Si el CEQ le había sacado una publicación o suspendido la cuenta, se conserva lo que indica el artículo 3.</p>
+<p>7.3. Antes de eliminar la cuenta, la App borra desde el celular del Usuario las fotos de carnet que haya subido. Si ese borrado falla (por ejemplo, por falta de conexión), la cuenta no se elimina y la App lo informa; en tal caso, el Usuario puede intentarlo de nuevo o solicitar la eliminación por correo electrónico.</p>
+<p>7.4. El registro de los últimos envíos de notificaciones conserva una copia del identificador del celular por un plazo máximo de dos (2) días, vencido el cual se borra automáticamente.</p>
+<p>7.5. Se conservan las sugerencias y los reportes enviados, con su texto, ya sin vinculación con la cuenta, y los votos, sin vinculación con ninguna persona.</p>
+<p>7.6. Si el Usuario es socio, el CEQ conserva sus datos en su padrón de socios (nombre, cédula, número de socio, vigencia, fecha de pago y observación) y el registro de las verificaciones de su carnet, ya sin vincularlos a ninguna cuenta.</p>
+<p>7.7. Los datos eliminados pueden permanecer en las copias de seguridad cifradas del CEQ. Se hace una copia por semana y se conservan las últimas veintiséis (26), normalmente unos seis (6) meses: al hacerse una copia nueva, la más antigua se borra. Las copias incluyen toda la base de datos: los datos de la cuenta, entre ellos el correo electrónico y la contraseña protegida con hash, y los registros mencionados en esta Política, aunque su plazo de borrado en la App sea menor. No incluyen los archivos, como las fotos de carnet.</p>
+<p>7.8. Las copias de seguridad se utilizan únicamente para recuperar el servicio ante una falla o una pérdida de datos. Si se restaura una copia, el CEQ volverá a eliminar las cuentas que se hubieran eliminado después de ella, en la medida en que pueda identificarlas.</p>
+<div class="nota"><p>Quien ya no tenga la App puede solicitar la eliminación de su cuenta escribiendo a <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a> desde el mismo correo con el que ingresa, con el asunto «Eliminar mi cuenta». El CEQ la eliminará, junto con las fotos de carnet que haya subido, dentro de los treinta (30) días y lo informará por correo electrónico.</p><p><a href="eliminar-cuenta.html">Cómo eliminar la cuenta</a></p></div>
+<h2 id="articulo-8">Artículo 8. Derechos del titular</h2>
+<p>8.1. El titular de los datos puede ejercer, en forma gratuita, los derechos de acceso, rectificación, actualización, supresión y oposición al tratamiento, así como revocar su consentimiento y ejercer los demás derechos que le reconozca la legislación vigente, incluida la garantía constitucional de habeas data.</p>
+<p>8.2. Casi todos los datos que guarda la App los carga el propio Usuario, quien puede consultarlos y modificarlos en la App, y eliminarlos como se indica en el artículo 7.</p>
+<p>8.3. Para consultar o corregir datos que no pueda modificar por sí mismo, como sus datos de socio, o para ejercer cualquier otro derecho, el Usuario puede escribir a <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a>, preferentemente desde el correo con el que ingresa a la App, indicando el derecho que ejerce y los datos a los que se refiere. El CEQ podrá solicitar información adicional razonable para verificar la identidad del solicitante y responderá en un plazo máximo de quince (15) días hábiles desde la recepción de la solicitud. La eliminación de la cuenta solicitada por correo electrónico se realiza en el plazo indicado en el artículo 7.</p>
+<p>8.4. Si el titular considera que su solicitud no fue debidamente atendida, podrá recurrir ante la autoridad de control competente o ante los órganos jurisdiccionales de la República del Paraguay.</p>
+<h2 id="articulo-9">Artículo 9. Medidas de seguridad</h2>
+<p>9.1. El CEQ aplica medidas técnicas y organizativas razonables para proteger los datos contra su pérdida, alteración, acceso no autorizado o divulgación, entre ellas:</p>
+<ol class="lista">
+<li><span>a)</span><span>cifrado de las comunicaciones entre la App y sus servidores (HTTPS);</span></li>
+<li><span>b)</span><span>contraseñas protegidas con hash por el servicio de inicio de sesión;</span></li>
+<li><span>c)</span><span>acceso a los datos protegido por usuario, de modo que cada Usuario solo accede a sus propios datos (salvo lo que otros publican en Tutorías) y quienes administran la App no acceden a sus datos académicos;</span></li>
+<li><span>d)</span><span>copias de seguridad semanales de la base de datos, cifradas y guardadas en un repositorio privado;</span></li>
+<li><span>e)</span><span>registro de cada consulta y límite por hora a las búsquedas manuales;</span></li>
+<li><span>f)</span><span>PIN y desbloqueo con huella o rostro que funcionan solo en el celular del Usuario.</span></li>
+</ol>
+<p>9.2. Ningún sistema es completamente invulnerable. En caso de un incidente de seguridad que afecte datos personales, el CEQ adoptará sin demora las medidas necesarias para mitigarlo, lo comunicará a los titulares afectados y, cuando corresponda, a la autoridad competente.</p>
+<h2 id="articulo-10">Artículo 10. Menores de edad</h2>
+<p>La App está dirigida a los estudiantes de la Facultad de Ciencias Químicas. Los datos de personas menores de dieciocho (18) años solo podrán proporcionarse con la autorización de su padre, madre o tutor.</p>
+<h2 id="articulo-11">Artículo 11. Modificaciones</h2>
+<p>El CEQ podrá modificar esta Política para adecuarla a cambios normativos o de la App. La versión vigente se publica en la App, con indicación de su número de versión y su fecha de actualización. Cuando los cambios sean sustanciales, se informarán de manera visible en la App.</p>
+<h2 id="articulo-12">Artículo 12. Contacto</h2>
+<p>Para cualquier consulta sobre esta Política o sobre el tratamiento de sus datos, el Usuario puede dirigirse a la Secretaría de Informática del CEQ:</p>
+<div class="nota"><p><strong>Secretaría de Informática del CEQ</strong><br><a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a></p><p class="domicilio">Centro de Estudiantes de Química, Facultad de Ciencias Químicas, Universidad Nacional de Asunción, Campus Universitario, San Lorenzo, Paraguay.</p><p><a class="boton" href="mailto:informatica@ceq-una.com">Escribir un correo</a></p></div>
+</div>
 </main>
-<footer><div class="c">Centro de Estudiantes de Química · Facultad de Ciencias Químicas · Universidad Nacional de Asunción · <a href="privacidad.html">Política de privacidad</a> · informatica@ceq-una.com</div></footer>
-</body></html>
+<footer class="ancho">
+<p><a href="./">Inicio</a> <a href="eliminar-cuenta.html">Eliminar cuenta</a></p>
+<p>Portal FCQ - Centro de Estudiantes de Química, Facultad de Ciencias Químicas, Universidad Nacional de Asunción</p>
+</footer>
+</body>
+</html>
