@@ -1,27 +1,42 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portal FCQ</title><link rel="icon" href="favicon.png"><style>
-:root{--marino:#173874;--cielo:#EFF7FE;--texto:#1d2433;--suave:#5b6577;--fondo:#ffffff}
-@media (prefers-color-scheme:dark){:root{--marino:#9cc0ff;--cielo:#172238;--texto:#e7ecf5;--suave:#a8b3c7;--fondo:#0e1524}}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.6}
-header{background:#173874;color:#fff;padding:20px 16px}header .c{display:flex;align-items:center;gap:12px}
-header img{width:44px;height:44px;background:#fff;border-radius:50%;padding:4px}header a{color:#fff;text-decoration:none;font-weight:700;letter-spacing:.04em}
-.c{max-width:760px;margin:0 auto}main{padding:24px 16px 48px}h1{color:var(--marino);text-transform:uppercase;letter-spacing:.03em;font-size:1.6rem;margin:.2em 0 .4em}
-h2{color:var(--marino);font-size:1.15rem;margin-top:1.8em}.tarjeta{background:var(--cielo);border-radius:14px;padding:16px 18px;margin:12px 0}
-a{color:var(--marino)}footer{border-top:1px solid #d9e2ef;padding:20px 16px;color:var(--suave);font-size:.9rem}
-ul{padding-left:1.2em}
-</style></head><body>
-<header><div class="c"><img src="logo-ceq.png" alt=""><a href="./">Portal FCQ · App del Centro de Estudiantes de Química</a></div></header>
-<main class="c">
-<h1>Portal FCQ</h1>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal FCQ</title>
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="fuentes/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="legal.css">
+<link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+<header>
+<div class="portada">
+<span class="logo"></span>
+<h1>Portal <span>FCQ</span></h1>
+<p>App del Centro de Estudiantes de Química</p>
+</div>
+<div class="borde"></div>
+</header>
+<main class="ancho">
 <p>Portal FCQ es la app del Centro de Estudiantes de Química (CEQ) de la FCQ-UNA. Ayuda a los estudiantes a organizar su carrera en un solo lugar.</p>
-<div class="tarjeta"><ul>
-<li>Malla de tu carrera con prerrequisitos y tu progreso.</li>
-<li>Calculadora de firma según el reglamento de la FCQ, y promedio de firma.</li>
-<li>Notas de finales por llamado, promedio con y sin aplazos.</li>
-<li>Horario, calendario académico y comunicados del CEQ.</li>
-<li>Carnet digital de socio.</li>
-</ul></div>
+<ul class="hoja filas">
+<li><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><circle cx="128" cy="96" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><circle cx="256" cy="416" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M256 256v112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><circle cx="384" cy="96" r="48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M128 144c0 74.67 68.92 112 128 112M384 144c0 74.67-68.92 112-128 112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/></svg></span><span>Malla de tu carrera con prerrequisitos y tu progreso.</span></li>
+<li><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><rect width="288" height="416" x="112" y="48" rx="32" ry="32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M160.01 112H352v64H160.01z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><circle cx="168" cy="248" r="24"/><circle cx="256" cy="248" r="24"/><circle cx="344" cy="248" r="24"/><circle cx="168" cy="328" r="24"/><circle cx="256" cy="328" r="24"/><circle cx="168" cy="408" r="24"/><circle cx="256" cy="408" r="24"/><rect width="48" height="128" x="320" y="304" rx="24" ry="24"/></svg></span><span>Calculadora de firma según el reglamento de la FCQ, y promedio de firma.</span></li>
+<li><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><path d="M32 192 256 64l224 128-224 128z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M112 240v128l144 80 144-80V240M480 368V192M256 320v128" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/></svg></span><span>Notas de finales por llamado, promedio con y sin aplazos.</span></li>
+<li><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><rect width="416" height="384" x="48" y="80" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32" rx="48"/><circle cx="296" cy="232" r="24"/><circle cx="376" cy="232" r="24"/><circle cx="296" cy="312" r="24"/><circle cx="376" cy="312" r="24"/><circle cx="136" cy="312" r="24"/><circle cx="216" cy="312" r="24"/><circle cx="136" cy="392" r="24"/><circle cx="216" cy="392" r="24"/><circle cx="296" cy="392" r="24"/><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32" d="M128 48v32M384 48v32"/><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="32" d="M464 160H48"/></svg></span><span>Horario, calendario académico y comunicados del CEQ.</span></li>
+<li><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><rect width="416" height="320" x="48" y="96" rx="56" ry="56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M48 192h416M128 300h48v20h-48z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="60px"/></svg></span><span>Carnet digital de socio.</span></li>
+</ul>
 <p>Se entra con la cuenta de Google o con un correo. Es gratuita y la mantiene la Secretaría de Informática del CEQ.</p>
-<p><a href="privacidad.html">Leé nuestra política de privacidad</a> · <a href="eliminar-cuenta.html">Eliminar tu cuenta</a>. Consultas: <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a>.</p>
+<ul class="hoja filas">
+<li><a href="privacidad.html"><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><path d="M336 176 225.2 304 176 255.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M463.1 112.37C373.68 96.33 336.71 84.45 256 48c-80.71 36.45-117.68 48.33-207.1 64.37C32.7 369.13 240.58 457.79 256 464c15.42-6.21 223.3-94.87 207.1-351.63" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/></svg></span><span>Leé nuestra política de privacidad</span><svg class="flecha" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true"><path d="m184 112 144 144-144 144" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48px"/></svg></a></li>
+<li><a href="eliminar-cuenta.html"><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><path d="m112 112 20 320c.95 18.49 14.4 32 32 32h184c17.67 0 30.87-13.51 32-32l20-320" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="M80 112h352" stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="32px"/><path d="M192 112V72h0a23.93 23.93 0 0 1 24-24h80a23.93 23.93 0 0 1 24 24h0v40M256 176v224M184 176l8 224M328 176l-8 224" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/></svg></span><span>Eliminar tu cuenta</span><svg class="flecha" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true"><path d="m184 112 144 144-144 144" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48px"/></svg></a></li>
+<li><a href="mailto:informatica@ceq-una.com"><span class="icono"><svg width="20" height="20" viewBox="0 0 512 512" aria-hidden="true"><rect width="416" height="320" x="48" y="96" rx="40" ry="40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/><path d="m112 160 144 112 144-112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="32px"/></svg></span><span>Consultas: <span class="correo">informatica@ceq-una.com</span></span><svg class="flecha" width="16" height="16" viewBox="0 0 512 512" aria-hidden="true"><path d="m184 112 144 144-144 144" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48px"/></svg></a></li>
+</ul>
 </main>
-<footer><div class="c">Centro de Estudiantes de Química · Facultad de Ciencias Químicas · Universidad Nacional de Asunción · <a href="privacidad.html">Política de privacidad</a> · informatica@ceq-una.com</div></footer>
-</body></html>
+<footer class="ancho">
+<p>Centro de Estudiantes de Química, Facultad de Ciencias Químicas, Universidad Nacional de Asunción</p>
+<p><a href="privacidad.html">Política de privacidad</a> <a href="mailto:informatica@ceq-una.com">informatica@ceq-una.com</a></p>
+</footer>
+</body>
+</html>

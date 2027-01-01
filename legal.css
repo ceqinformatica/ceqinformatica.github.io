@@ -1,5 +1,5 @@
-/* Privacidad y Eliminar cuenta, con el mismo diseño que la pantalla de la app
-   (ceq-app: src/components/DocumentoLegal.tsx y src/tema.ts). Solo lo usan esas dos páginas. */
+/* Inicio, Privacidad y Eliminar cuenta, con el mismo diseño que la pantalla de la app
+   (ceq-app: src/components/DocumentoLegal.tsx y src/tema.ts). Inicio suma inicio.css; abrir.html no lo usa. */
 @font-face{font-family:Inter;src:url(fuentes/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--franja:#CDE7F8;--fondo:#EFF7FD;--hoja:#E8F4FC;--nota:#FFFFFF;--relleno:#DCECF8;--tinta:#1870A8;--tintaFuerte:#0F5F94;--azul:#1870A8;--texto:#102F46;--suave:#4F677A;--linea:#D5E4EF}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--franja:#112C40;--fondo:#000000;--hoja:#12283A;--nota:#131B22;--relleno:#1B2A37;--tinta:#8CCDF2;--tintaFuerte:#B5DDF6;--azul:#7CC3EE;--texto:#F5F5F7;--suave:#A1A1A8;--linea:#38383A}}
