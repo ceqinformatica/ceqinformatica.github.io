@@ -11,7 +11,7 @@ main>p{margin:0 4px}
 main>.hoja{margin:16px 0 20px;padding:8px 16px;background:var(--nota)}
 .filas li,.filas a{display:flex;align-items:center;gap:12px}
 .filas li{min-height:56px;padding:8px 0}
-.filas li+li{border-top:1px solid var(--linea)}
+.filas li+li{margin-top:0;border-top:1px solid var(--linea)}
 .filas li>span:last-child,.filas a>span:nth-child(2){flex:1;min-width:0}
 .filas a{width:100%;min-height:44px;font-weight:600;text-decoration:none}
 .filas a:hover span+span{text-decoration:underline}
